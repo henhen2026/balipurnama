@@ -47,7 +47,7 @@ export default function ResourceForm({ resource, config, record, maps }: Props) 
         ) : null}
       </div>
 
-      <form className="admin-form" action={action} encType="multipart/form-data">
+      <form className="admin-form" action={action}>
         <input type="hidden" name="resource" value={resource} />
         {isEdit ? <input type="hidden" name="id" value={record.id} /> : null}
 

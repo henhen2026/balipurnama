@@ -79,7 +79,7 @@ export default async function AdminSettingsPage({
         </div>
       </div>
 
-      <form className="admin-form" action={settingsAction} encType="multipart/form-data">
+      <form className="admin-form" action={settingsAction}>
         <div className="panel">
           <div className="panel__head">
             <div>

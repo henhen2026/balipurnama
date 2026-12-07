@@ -18,7 +18,7 @@ export default function PaymentForm({ code, reference }: Props) {
   const errors = state.errors || {};
 
   return (
-    <form action={formAction} className="form-grid" encType="multipart/form-data">
+    <form action={formAction} className="form-grid">
       {reference ? (
         <div className="notice-box" style={{ marginBottom: 20 }}>
           <strong>{reference.label}</strong>
