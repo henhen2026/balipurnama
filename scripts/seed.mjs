@@ -7,7 +7,9 @@ import { neon } from "@neondatabase/serverless";
 import bcrypt from "bcryptjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const sql = neon(process.env.DATABASE_URL);
+// DDL and bulk seeding run over the direct (non-pooled) connection when available.
+const connectionString = process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL;
+const sql = neon(connectionString);
 
 const now = new Date().toISOString();
 

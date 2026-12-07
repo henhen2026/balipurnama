@@ -12,6 +12,8 @@
     "db:seed": "node --env-file=.env.local scripts/seed.mjs"
   },
   "dependencies": {
+    "@neon/config": "^1.14.18",
+    "@neon/env": "^2.1.21",
     "@neondatabase/serverless": "^1.2.2",
     "@vercel/blob": "^2.0.0",
     "bcryptjs": "^3.0.2",

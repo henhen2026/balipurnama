@@ -45,7 +45,8 @@ Buka `http://localhost:3000`.
 
 | Variabel | Wajib | Keterangan |
 | --- | --- | --- |
-| `DATABASE_URL` | ya | Connection string Neon/Postgres (pooled). |
+| `DATABASE_URL` | ya | Connection string Neon/Postgres (pooled), dipakai aplikasi saat runtime. |
+| `DATABASE_URL_UNPOOLED` | tidak | Koneksi langsung untuk migrasi/DDL; dipakai `npm run db:seed` bila tersedia. |
 | `AUTH_SECRET` | ya | String acak panjang untuk menandatangani sesi admin. |
 | `BLOB_READ_WRITE_TOKEN` | tidak | Aktifkan upload ke Vercel Blob. |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` | tidak | Kredensial admin saat seeding. |

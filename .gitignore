@@ -37,3 +37,4 @@ Thumbs.db
 # Test artifacts
 tests/*.log
 tests/tmp/
+.neon
