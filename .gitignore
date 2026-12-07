@@ -1,25 +1,32 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+.next-env.d.ts
+*.tsbuildinfo
+
 # Environment & secrets
 .env
 .env.*
 !.env.example
 
-# Local database & SQLite sidecar files
-/storage/*.sqlite
-/storage/*.sqlite-*
-/storage/*.sqlite3
-/storage/*.sqlite3-*
+# Vercel
+.vercel
 
-# Logs and cache
-/storage/logs/*
-!/storage/logs/.gitkeep
-/storage/cache/*
-!/storage/cache/.gitkeep
+# Local data
+/storage/
 
-# Uploaded files (keep folder structure)
-/public/uploads/content/*
-!/public/uploads/content/.gitkeep
-/public/uploads/proofs/*
-!/public/uploads/proofs/.gitkeep
+# Local legacy PHP data
+legacy/.env
+legacy/storage/*.sqlite*
+legacy/storage/logs/*
+legacy/storage/cache/*
+legacy/public/uploads/content/*
+legacy/public/uploads/proofs/*
+!legacy/storage/logs/.gitkeep
+!legacy/storage/cache/.gitkeep
+!legacy/public/uploads/content/.gitkeep
+!legacy/public/uploads/proofs/.gitkeep
 
 # OS / editor
 .DS_Store
@@ -28,5 +35,5 @@ Thumbs.db
 .vscode/
 
 # Test artifacts
-/tests/*.log
-/tests/tmp/
+tests/*.log
+tests/tmp/
