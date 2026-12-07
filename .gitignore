@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local database & SQLite sidecar files
+/storage/*.sqlite
+/storage/*.sqlite-*
+/storage/*.sqlite3
+/storage/*.sqlite3-*
+
+# Logs and cache
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/cache/*
+!/storage/cache/.gitkeep
+
+# Uploaded files (keep folder structure)
+/public/uploads/content/*
+!/public/uploads/content/.gitkeep
+/public/uploads/proofs/*
+!/public/uploads/proofs/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test artifacts
+/tests/*.log
+/tests/tmp/
